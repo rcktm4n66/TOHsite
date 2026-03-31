@@ -1,0 +1,107 @@
+{
+  "hero-contractor-at-work.jpg": {
+    "success": false,
+    "width": 2500,
+    "height": 1497,
+    "message": "Ratio mismatch: 1.67 vs 1.78",
+    "url": "https://images.squarespace-cdn.com/content/v1/5ea9cce7f2490e11ff607f3c/5e94859b-9638-40b9-bf17-a2c8239539ea/KarmanBG+020+%28edited%29.png"
+  },
+  "service-kitchen-remodeling.jpg": {
+    "success": true,
+    "width": 680,
+    "height": 513,
+    "message": "OK",
+    "url": "http://bcentinc.com/wp-content/uploads/2025/06/Contractors-for-Kitchen-Renovations.jpg"
+  },
+  "service-bathroom-renovation.jpg": {
+    "success": false,
+    "width": 900,
+    "height": 600,
+    "message": "Ratio mismatch: 1.50 vs 1.33",
+    "url": "https://metrobathandtile.com/wp-content/uploads/contemporary-bathroom-elements.jpg"
+  },
+  "service-plumbing.jpg": {
+    "success": true,
+    "width": 808,
+    "height": 606,
+    "message": "OK",
+    "url": "https://www.hermanallenplumbing.com/app/uploads/2025/06/Plumbing-27616800-808x606-1.jpg"
+  },
+  "service-electrical.jpg": {
+    "success": true,
+    "width": 1200,
+    "height": 900,
+    "message": "OK",
+    "url": "https://douglaselectric.us/wp-content/uploads/2025/09/B07A8871-1200x900.jpg"
+  },
+  "service-carpentry-deck.jpg": {
+    "success": false,
+    "width": 1500,
+    "height": 1000,
+    "message": "Ratio mismatch: 1.50 vs 1.33",
+    "url": "https://lecoinc.com/wp-content/uploads/2023/05/man-electrical-technician-working-switchboard-with-fuses.jpg"
+  },
+  "service-painting.jpg": {
+    "success": true,
+    "width": 700,
+    "height": 525,
+    "message": "OK",
+    "url": "https://cdn.treehouseinternetgroup.com/core/images/painters/interior/interior-painter-work-lg.jpg"
+  },
+  "portfolio-kitchen-completed.jpg": {
+    "success": true,
+    "width": 4000,
+    "height": 2250,
+    "message": "OK",
+    "url": "https://d6y5eqdcxq8w3.cloudfront.net/assets/blog/blog_appliances/spencers-modern-kitchen-header.jpg"
+  },
+  "portfolio-bathroom-finished.jpg": {
+    "success": false,
+    "width": 1440,
+    "height": 960,
+    "message": "Ratio mismatch: 1.50 vs 1.78",
+    "url": "https://www.avintagesplendor.com/wp-content/uploads/2020/02/AnnetteVartanian_012420204901-1440x960.jpg"
+  },
+  "portfolio-deck-patio.jpg": {
+    "success": false,
+    "width": 1200,
+    "height": 800,
+    "message": "Ratio mismatch: 1.50 vs 1.78",
+    "url": "https://sola-images.s3.us-west-2.amazonaws.com/wp-content/uploads/2024/08/13121813/Outdoor-Living-Best-After-Photo-1.jpg"
+  },
+  "portfolio-interior-renovation.jpg": {
+    "success": false,
+    "width": 1920,
+    "height": 1155,
+    "message": "Ratio mismatch: 1.66 vs 1.78",
+    "url": "https://media-production.lp-cdn.com/cdn-cgi/image/format=auto,quality=85,fit=scale-down,width=1920/https://media-production.lp-cdn.com/media/qgrez097sjxtaenkm1j7"
+  },
+  "team-male-contractor.jpg": {
+    "success": true,
+    "width": 740,
+    "height": 740,
+    "message": "OK",
+    "url": "https://img.freepik.com/free-photo/front-view-man-with-helmet-crossed-arms_23-2148269265.jpg?semt=ais_hybrid&w=740&q=80"
+  },
+  "team-female-contractor.jpg": {
+    "success": true,
+    "width": 2002,
+    "height": 2002,
+    "message": "OK",
+    "url": "https://www.nibbi.com/wp-content/uploads/2024/04/Tonya_Johnson.jpg"
+  },
+  "team-project-manager.jpg": {
+    "success": true,
+    "width": 626,
+    "height": 626,
+    "message": "OK",
+    "url": "https://img.freepik.com/premium-photo/portrait-office-businessman-startup-with-confidence-casual-fashion-small-business-creative-professional-art-director-entrepreneur-desk-with-pride-project-management-smile_590464-279850.jpg"
+  },
+  "about-team-collaboration.jpg": {
+    "success": true,
+    "width": 1280,
+    "height": 720,
+    "message": "OK",
+    "url": "https://i.ytimg.com/vi/r-LDFHM3VnQ/maxresdefault.jpg"
+  }
+}

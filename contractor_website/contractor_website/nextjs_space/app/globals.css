@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-blue: #1a2e3b;
+  --secondary-blue: #2a4a5c;
+  --accent-green: #4a7c59;
+  --accent-green-light: #5a9469;
+  --neutral-dark: #2c3e50;
+  --neutral-gray: #6b7c8a;
+  --neutral-light: #f8fafc;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply antialiased text-neutral-dark;
+  }
+}
+
+@layer components {
+  .container-max {
+    @apply max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .btn-primary {
+    @apply bg-[#4a7c59] hover:bg-[#5a9469] text-white font-semibold py-3 px-6 rounded-md transition-all duration-300 shadow-md hover:shadow-lg;
+  }
+  
+  .btn-secondary {
+    @apply bg-[#1a2e3b] hover:bg-[#2a4a5c] text-white font-semibold py-3 px-6 rounded-md transition-all duration-300 shadow-md hover:shadow-lg;
+  }
+  
+  .section-padding {
+    @apply py-16 md:py-24;
+  }
+  
+  .card-shadow {
+    @apply shadow-lg hover:shadow-xl transition-shadow duration-300;
+  }
+}
+
+[data-hydration-error] {
+  display: none !important;
+}
